@@ -1,0 +1,21 @@
+name: dummy-harness-gen
+type:
+  - harness-gen
+version: 1.0.0
+docker_registry: local
+
+crs_run_phase:
+  generator:
+    dockerfile: oss-crs/generator.Dockerfile
+
+supported_target:
+  mode:
+    - full
+    - delta
+  language:
+    - c
+    - c++
+  sanitizer:
+    - address
+  architecture:
+    - x86_64
